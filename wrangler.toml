@@ -1,0 +1,14 @@
+name = "claude-bitbucket-connector"
+main = "worker/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "KV"
+id = "a1e15d6b6d344d6dbbdd46c3d4fd54af"
+
+# Set these with: wrangler secret put <NAME>
+# SERVER_URL      — e.g. https://claude-bitbucket-connector.<subdomain>.workers.dev
+# BITBUCKET_KEY   — Bitbucket OAuth consumer key
+# BITBUCKET_SECRET— Bitbucket OAuth consumer secret
+# JWT_SECRET      — random secret string for signing JWTs
